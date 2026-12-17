@@ -79,16 +79,24 @@
 
     <section class="real-estate-hero">
 
-        <img
-            src="https://img43.rajce.idnes.cz/d4302/19/19864/19864657_681ea3faf3f983f24a2ae4b5e2a65928/images/Nvrhbeznzvu.jpg?ver=0"
-            alt="Reality">
+        <video
+            class="hero-background-video"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            aria-label="Video záběry z kulturních a společenských akcí">
+            <source src="hero-video.mp4" type="video/mp4">
+            Váš prohlížeč nepodporuje přehrávání videa.
+        </video>
 
         <div class="hero-overlay"></div>
 
         <div class="hero-content reveal">
 
             <span class="hero-tag">
-                Kulutrní akce a Eventy
+                Kulturní akce a Eventy
             </span>
 
             <h1>
@@ -198,21 +206,151 @@
 </section>
 
 
-<!-- FOTO 2 -->
 
-<section class="showcase-section">
+<!-- UKÁZKY FOTOGRAFOVÁNÍ -->
+<section class="event-gallery-section section-space" id="ukazky">
+    <div class="container">
 
-    <img
-        src="https://img43.rajce.idnes.cz/d4302/19/19864/19864657_681ea3faf3f983f24a2ae4b5e2a65928/images/Nvrhbeznzvu1.jpg?ver=0"
-        alt="Nemovitost">
+        <div class="text-center mb-5 reveal">
+            <span class="section-tag">Ukázky práce</span>
+            <h2 class="section-title mx-auto mt-3">Fotografie z akcí</h2>
+            <p class="section-text mx-auto mt-3" style="max-width:700px;">
+                Vyberte si galerii a prohlédněte si fotografie.
+            </p>
+        </div>
 
+        <div class="event-gallery-group">
+            <div class="event-gallery-heading reveal">
+                <span class="section-tag">Kulturní akce</span>
+            </div>
+
+            <div class="portrait-preview-grid">
+                <button class="portrait-preview reveal" type="button" data-gallery="hynek"
+                        aria-label="Otevřít galerii Hynek">
+                    <img src="https://img43.rajce.idnes.cz/d4302/19/19864/19864657_681ea3faf3f983f24a2ae4b5e2a65928/images/HodyVracov-162.jpg?ver=0"
+                         alt="Fotografie – Hynek" loading="lazy">
+                    <span class="preview-glass">
+                        <span class="preview-kicker">KULTURNÍ AKCE</span>
+                        <span class="preview-title">Vracovské Hody</span>
+                        <span class="preview-action">Prohlédnout galerii <i class="bi bi-arrow-up-right"></i></span>
+                    </span>
+                </button>
+
+                <button class="portrait-preview reveal" type="button" data-gallery="foceni2"
+                        aria-label="Otevřít galerii Amálka">
+                    <img src="https://img43.rajce.idnes.cz/d4302/19/19864/19864657_681ea3faf3f983f24a2ae4b5e2a65928/images/Untitled-93.jpg?ver=0"
+                         alt="Fotografie – Amálka" loading="lazy">
+                    <span class="preview-glass">
+                        <span class="preview-kicker">KULTURNÍ AKCE</span>
+                        <span class="preview-title">Truhlice Vzpomínek</span>
+                        <span class="preview-action">Prohlédnout galerii <i class="bi bi-arrow-up-right"></i></span>
+                    </span>
+                </button>
+
+                <button class="portrait-preview reveal" type="button" data-gallery="foceni3"
+                        aria-label="Otevřít galerii Sabča">
+                    <img src="https://img43.rajce.idnes.cz/d4302/19/19864/19864657_681ea3faf3f983f24a2ae4b5e2a65928/images/Ples_Vracov-60.jpg?ver=0"
+                         alt="Fotografie – Sabča" loading="lazy">
+                    <span class="preview-glass">
+                        <span class="preview-kicker">KULTURNÍ AKCE</span>
+                        <span class="preview-title">Ples města</span>
+                        <span class="preview-action">Prohlédnout galerii <i class="bi bi-arrow-up-right"></i></span>
+                    </span>
+                </button>
+
+                <button class="portrait-preview reveal" type="button" data-gallery="foceni4"
+                        aria-label="Otevřít galerii Anička">
+                    <img src="https://img43.rajce.idnes.cz/d4302/19/19864/19864657_681ea3faf3f983f24a2ae4b5e2a65928/images/IMG_7619.jpg?ver=0"
+                         alt="Fotografie – Anička" loading="lazy">
+                    <span class="preview-glass">
+                        <span class="preview-kicker">KULTURNÍ AKCE</span>
+                        <span class="preview-title">Den dětí</span>
+                        <span class="preview-action">Prohlédnout galerii <i class="bi bi-arrow-up-right"></i></span>
+                    </span>
+                </button>
+            </div>
+        </div>
+
+        <div class="event-gallery-group event-gallery-group-sport">
+            <div class="event-gallery-heading reveal">
+                <span class="section-tag">Sportovní akce</span>
+            </div>
+
+            <div class="portrait-preview-grid event-sport-grid">
+                <button class="portrait-preview reveal" type="button" data-gallery="sport-hynek"
+                        aria-label="Otevřít sportovní galerii Hynek">
+                    <img src="https://img43.rajce.idnes.cz/d4302/19/19864/19864657_681ea3faf3f983f24a2ae4b5e2a65928/images/ValaskHrb-112.jpg?ver=0"
+                         alt="Sportovní fotografie – Hynek" loading="lazy">
+                    <span class="preview-glass">
+                        <span class="preview-kicker">SPORTOVNÍ AKCE</span>
+                        <span class="preview-title">Valašský Hrb</span>
+                        <span class="preview-action">Prohlédnout galerii <i class="bi bi-arrow-up-right"></i></span>
+                    </span>
+                </button>
+
+                <button class="portrait-preview reveal" type="button" data-gallery="sport-amalka"
+                        aria-label="Otevřít sportovní galerii Amálka">
+                    <img src="https://img43.rajce.idnes.cz/d4302/19/19864/19864657_681ea3faf3f983f24a2ae4b5e2a65928/images/VVNM-150.jpg?ver=0"
+                         alt="Sportovní fotografie – Amálka" loading="lazy">
+                    <span class="preview-glass">
+                        <span class="preview-kicker">SPORTOVNÍ AKCE</span>
+                        <span class="preview-title">Volejbal VNM</span>
+                        <span class="preview-action">Prohlédnout galerii <i class="bi bi-arrow-up-right"></i></span>
+                    </span>
+                </button>
+            </div>
+        </div>
+
+    </div>
 </section>
+
+<!-- LIQUID GLASS LIGHTBOX -->
+<div class="liquid-gallery" id="liquidGallery" aria-hidden="true">
+    <div class="liquid-gallery-backdrop" data-gallery-close></div>
+
+    <div class="liquid-gallery-panel" role="dialog" aria-modal="true"
+         aria-labelledby="liquidGalleryTitle" tabindex="-1">
+
+        <div class="liquid-gallery-header">
+            <div>
+                <span class="liquid-gallery-eyebrow">TD-PHOTO · REPORTÁŽNÍ FOTOGRAFIE</span>
+                <h2 id="liquidGalleryTitle">Galerie</h2>
+            </div>
+
+            <button class="liquid-close" id="liquidClose" type="button" aria-label="Zavřít galerii">
+                <i class="bi bi-x-lg"></i>
+            </button>
+        </div>
+
+        <div class="liquid-photo-stage" id="liquidPhotoStage">
+            <button class="liquid-arrow liquid-prev" id="liquidPrev" type="button"
+                    aria-label="Předchozí fotografie">
+                <i class="bi bi-chevron-left"></i>
+            </button>
+
+            <img id="liquidMainImage" src="" alt="Fotografie z galerie">
+
+            <button class="liquid-arrow liquid-next" id="liquidNext" type="button"
+                    aria-label="Další fotografie">
+                <i class="bi bi-chevron-right"></i>
+            </button>
+        </div>
+
+        <div class="liquid-gallery-footer">
+            <span id="liquidCounter">1 / 1</span>
+            <div class="liquid-progress-track"><span id="liquidProgress"></span></div>
+            <span class="liquid-gallery-hint">Použijte šipky nebo přejeďte prstem</span>
+        </div>
+    </div>
+</div>
+
+
+
   
  <!-- CENÍK -->
 
 <section class="pricing-section section-space" id="cenik">
 
-```
 <div class="container">
 
     <div class="text-center mb-5 reveal">
@@ -225,13 +363,18 @@
             Fotografování akcí
         </h2>
 
-        <p class="section-text mx-auto mt-3" style="max-width:700px;">
+        <p class="section-text mx-auto mt-3" style="max-width:1200px;">
 
-            Každá akce je jiná. Cena se odvíjí od délky fotografování,
-            rozsahu zakázky a požadovaného výstupu.
+            Cena focení se vždy odvíjí od konkrétní akce, její délky, požadovaného počtu fotografií a vašich představ. Mám připraveno několik cenových balíčků, které vám rád na vyžádání zašlu.
+
+
 
         </p>
-
+      
+      <p class="section-text mx-auto mt-3" style="max-width:1200px;">
+Stačí se mi ozvat, říct mi něco málo o vaší představě a společně najdeme variantu, která vám bude nejlépe vyhovovat. Rád vám připravím i nabídku na míru!
+        </p>
+      
     </div>
 
     <div class="row g-4">
@@ -256,16 +399,16 @@
 
                 <ul>
 
-                    <li>Reportážní fotografie</li>
-                    <li>Výběr a úprava fotografií</li>
+                    <li>Reportážní fotografie celé akce</li>
+                    <li>Profesionální výběr a úprava fotografií</li>
                     <li>Možnost záběrů z dronu</li>
-                    <li>Možnost krátkého promo videa</li>
+                    <li>Krátká dynamická videa akce</li>
 
                 </ul>
 
                 <div class="price-note">
 
-                    Od 2 500 Kč
+                    Od 3 000 ,-
 
                 </div>
 
@@ -293,16 +436,16 @@
 
                 <ul>
 
-                    <li>Reportážní fotografie</li>
-                    <li>Zachycení atmosféry akce</li>
-                    <li>Výběr a úprava fotografií</li>
-                    <li>Možnost krátkého promo videa</li>
+                    <li>Reportážní fotografie celé akce</li>
+                    <li>Zachycení atmosféry </li>
+                    <li>Profesionální výběr a úprava fotografií</li>
+                    <li>Krátká dynamická videa akce</li>
 
                 </ul>
 
                 <div class="price-note">
 
-                    Od 2 500 Kč
+                    Od 3 000,- 
 
                 </div>
 
@@ -317,11 +460,11 @@
             <div class="price-card">
 
                 <div class="price-icon">
-                    ⭐
+                    🏃🏻
                 </div>
 
                 <h3>
-                    Akce na míru
+                    Sportovní akce
                 </h3>
 
                 <p class="price-subtitle">
@@ -330,16 +473,16 @@
 
                 <ul>
 
-                    <li>Sportovní utkání a turnaje</li>
-                    <li>Soukromé akce</li>
+                    <li>Kompletní reportáž turnaje</li>
+                    <li>Zachycení akce i emocí</li>
                     <li>Individuální rozsah focení</li>
-                    <li>Možnost krátkého promo videa</li>
+                    <li>Krátká dynamická videa akce</li>
 
                 </ul>
 
                 <div class="price-note">
 
-                    Cena dle rozsahu
+                    Od 2 500,-
 
                 </div>
 
@@ -353,28 +496,19 @@
 
         <p class="section-text">
 
-            Doprava mimo okres Hodonín je účtována 15 Kč/km.
+       Doprava je účtována 8 Kč/km.
 
         </p>
 
     </div>
 
 </div>
-```
 
 </section>
 
 
 
-<!-- FOTO 3 -->
 
-<section class="showcase-section showcase-large">
-
-    <img
-        src="https://img43.rajce.idnes.cz/d4302/19/19864/19864657_681ea3faf3f983f24a2ae4b5e2a65928/images/Nvrhbeznzvu2.jpg?ver=0"
-        alt="Nemovitost">
-
-</section>
   
 <!-- KONTAKT -->
 
